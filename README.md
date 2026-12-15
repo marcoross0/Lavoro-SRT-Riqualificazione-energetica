@@ -1,3 +1,10 @@
-Nella Repo sono presenti i file separati per poter vedere la presentazione e il rendering come sono stati intesi, o un file PDF per poter visualizzare comodamente entrambi i file insieme senza la possibilita di navigare nel rendering
-Per il lavoro sono stati usati Gemini (Generatore di prompt), Claude AI (Presentazione e rendering 3D), V0 Vercel (Ottimizazione fasi iniziali del rendering 3D)
+# Lavoro EDUCAZIONE CIVICA – Riqualificazione Energetica
 
+Progetto dedicato allo studio e alla presentazione di un intervento di **riqualificazione energetica residenziale**, completo di elaborati grafici, render 3D e presentazione web interattiva.
+
+## Contenuto della repository
+
+* **Presentazione PDF con render 3D:** documento principale con l'analisi tecnica dell'intervento e i render 3D integrati.
+* **Presentazione web animata:** versione interattiva con animazioni realizzata in HTML/CSS/JS.
+* **`index.html`:** pagina web dedicata alla visualizzazione del render e dei contenuti del progetto.
+* **`README` / Documentazione prompt:** raccolta dei prompt utilizzati per la generazione e la realizzazione dei contenuti del progetto.

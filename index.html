@@ -1572,6 +1572,7 @@ const seg=document.createElement('span');seg.className='seg';seg.setAttribute('r
 const mk_=(t,s,al)=>{const b=document.createElement('button');b.textContent=t;b.title=al;b.setAttribute('aria-label',al);b.setAttribute('aria-pressed','false');b.onclick=()=>imposta(stato===s?null:s);seg.append(b);return b};
 const bP=mk_('Prima','prima','Mostra lo stato attuale con gli impianti da sostituire'),bD=mk_('Dopo','dopo','Mostra la casa riqualificata');
 document.getElementById('modes').insertBefore(seg,lb);
+const bPres=document.createElement('button');bPres.textContent='Presentazione ↗';bPres.title='Apri la presentazione tecnica (presentazione.html)';bPres.setAttribute('aria-label','Apri la presentazione tecnica');bPres.onclick=()=>{location.href='presentazione.html'};document.getElementById('modes').append(bPres);
 function imposta(s){
  stato=s;gPrima.visible=s==='prima';gDopo.visible=s==='dopo';
  const vecchi=s!=='dopo';                       // nel DOPO gli impianti dismessi non ci sono più
@@ -1626,6 +1627,7 @@ window.__riq={attivo:()=>!!stato&&mode!=='walk',labels(occupate){
 }};
 window.riqualificazione={gruppo:riq,prima:gPrima,dopo:gDopo,edificio:gEdif,imposta};
 imposta(null);
+if(/^#(prima|dopo)$/.test(location.hash))imposta(location.hash.slice(1));   // collegamento dalla presentazione: index.html#prima / #dopo
 })();
 
 setMode('orbit');requestAnimationFrame(loop);
